@@ -90,7 +90,76 @@ a{color:inherit;text-decoration:none}
 .footerin{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
 .wa-float{position:fixed;right:20px;bottom:20px;z-index:6;background:#20c968;color:white;padding:15px 19px;border-radius:50px;font-weight:900;box-shadow:0 8px 28px #0004}
 .menu{display:none;background:none;border:1px solid #ffffff55;color:white;padding:8px 11px;border-radius:8px;font-size:1.1rem}
+/* PRICING */
+.pricing-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+margin-top:35px;
+}
+.price-card{
+background:white;
+border:1px solid #e2eaf7;
+border-radius:20px;
+padding:27px;
+text-align:left;
+box-shadow:0 12px 35px #0b2c5c08;
+}
+.price-card h3{margin-top:0}
+.price-card p{color:#64748b;line-height:1.6}
+.price-tag{
+font-size:1.25rem;
+font-weight:900;
+color:#1268e8;
+margin:18px 0;
+}
+.price-card ul{
+padding-left:20px;
+color:#64748b;
+line-height:2;
+}
+.review-box{
+background:white;
+padding:25px;
+border:1px solid #e2eaf7;
+border-radius:18px;
+text-align:left;
+}
+.review-box p{color:#64748b;line-height:1.7}
+.enquiry-form{
+max-width:700px;
+margin:35px auto 0;
+background:white;
+padding:28px;
+border-radius:20px;
+box-shadow:0 12px 35px #0b2c5c10;
+text-align:left;
+}
+.enquiry-form label{
+display:block;
+font-weight:700;
+margin:15px 0 7px;
+}
+.enquiry-form input,
+.enquiry-form select,
+.enquiry-form textarea{
+width:100%;
+padding:14px;
+border:1px solid #dce5f2;
+border-radius:10px;
+font:inherit;
+}
+.enquiry-form textarea{min-height:120px}
+.enquiry-form button{
+border:0;
+cursor:pointer;
+margin-top:20px;
+width:100%;
+}
 
+@media(max-width:760px){
+.pricing-grid{grid-template-columns:1fr}
+}
 @media(max-width:760px){
 .links{display:none;position:absolute;top:72px;left:0;right:0;background:#07152f;padding:18px 4%;flex-direction:column}
 .links.open{display:flex}
@@ -120,6 +189,8 @@ a{color:inherit;text-decoration:none}
 <a href="#home">Home</a>
 <a href="#services">Services</a>
 <a href="#portfolio">Portfolio</a>
+<a href="#pricing">Pricing</a>
+<a href="#enquiry">Enquiry</a>
 <a href="#about">About</a>
 <a href="#contact">Contact</a>
 </nav>
@@ -288,7 +359,113 @@ a{color:inherit;text-decoration:none}
 
 </div>
 </section>
+<!-- PRICING -->
+<section class="section" id="pricing">
+<div class="wrap center">
+<span class="kicker">Simple and flexible</span>
+<h2>Our Services & Pricing</h2>
+<p class="lead">Every project is different. Contact us for a quotation that matches your needs and budget.</p>
 
+<div class="pricing-grid">
+
+<div class="price-card">
+<h3>Website Development</h3>
+<p>Professional websites for businesses, schools and individuals.</p>
+<div class="price-tag">Custom Quote</div>
+<ul>
+<li>Responsive website design</li>
+<li>Professional presentation</li>
+<li>Mobile-friendly layout</li>
+<li>Project-based pricing</li>
+</ul>
+<a class="work-cta" href="https://wa.me/2348030627369?text=I%20want%20a%20website%20quotation.">Get a Quote →</a>
+</div>
+
+<div class="price-card">
+<h3>Flyer & Logo Design</h3>
+<p>Creative designs that help your brand stand out.</p>
+<div class="price-tag">Custom Quote</div>
+<ul>
+<li>Business flyers</li>
+<li>Promotional graphics</li>
+<li>Logo creation</li>
+<li>Brand identity designs</li>
+</ul>
+<a class="work-cta" href="https://wa.me/2348030627369?text=I%20want%20a%20design%20quotation.">Get a Quote →</a>
+</div>
+
+<div class="price-card">
+<h3>Typing & Documents</h3>
+<p>Neat, accurate and professional document services.</p>
+<div class="price-tag">Custom Quote</div>
+<ul>
+<li>Typing and editing</li>
+<li>PDF formatting</li>
+<li>Excel spreadsheets</li>
+<li>PowerPoint presentations</li>
+</ul>
+<a class="work-cta" href="https://wa.me/2348030627369?text=I%20want%20a%20document%20services%20quotation.">Get a Quote →</a>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section alt">
+<div class="wrap center">
+<span class="kicker">Customer experience</span>
+<h2>Our Commitment to You</h2>
+<p class="lead">Every project deserves attention, clear communication and care from beginning to delivery.</p>
+
+<div class="pricing-grid">
+<div class="review-box">
+<h3>Quality First</h3>
+<p>We aim to deliver creative, polished work that represents your ideas professionally.</p>
+</div>
+<div class="review-box">
+<h3>Clear Communication</h3>
+<p>We discuss your requirements and keep you informed throughout your project.</p>
+</div>
+<div class="review-box">
+<h3>Customer Satisfaction</h3>
+<p>Your feedback matters. We work with you to achieve the agreed project outcome.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- CUSTOMER ENQUIRY -->
+<section class="section" id="enquiry">
+<div class="wrap center">
+<span class="kicker">Let's get started</span>
+<h2>Tell Us About Your Project</h2>
+<p class="lead">Complete the details below and send your enquiry directly to Malix Digital on WhatsApp.</p>
+
+<form class="enquiry-form" onsubmit="sendEnquiry(event)">
+
+<label for="customerName">Your Name</label>
+<input id="customerName" type="text" placeholder="Enter your name" required>
+
+<label for="customerService">Service Required</label>
+<select id="customerService" required>
+<option value="">Choose a service</option>
+<option>Website Development</option>
+<option>Flyer Design</option>
+<option>Logo Design</option>
+<option>Typing and Documents</option>
+<option>Excel and PowerPoint</option>
+<option>Other Digital Services</option>
+</select>
+
+<label for="customerMessage">Tell us what you need</label>
+<textarea id="customerMessage" placeholder="Describe your project..." required></textarea>
+
+<button class="btn blue" type="submit">Send Enquiry on WhatsApp →</button>
+
+</form>
+</div>
+</section>
 <!-- ABOUT -->
 <section class="section" id="about">
 <div class="wrap center">
