@@ -1,92 +1,363 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Malix Digital — website development, graphic and flyer design, typing and document services, and digital brand solutions.">
 <title>Malix Digital | Build Your Digital Presence</title>
+
 <style>
-:root{--navy:#07152f;--blue:#1268e8;--cyan:#4cc9f0;--gold:#ffc928;--ink:#10203d;--muted:#64748b;--paper:#f5f8ff}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink);background:white}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}.nav{position:sticky;top:0;z-index:5;background:#07152fee;backdrop-filter:blur(14px);color:#fff;border-bottom:1px solid #ffffff20}.navin{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:900;font-size:1.25rem;letter-spacing:.04em}.brand b{color:var(--gold)}.links{display:flex;gap:23px;font-size:.9rem;color:#dce8ff}.links a:hover{color:var(--gold)}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 20px;border-radius:999px;font-weight:800;background:var(--gold);color:#101b32;box-shadow:0 8px 24px #ffc92830}.btn.blue{background:var(--blue);color:white}.hero{color:white;background:radial-gradient(circle at 80% 10%,#174fa4 0,transparent 32%),linear-gradient(125deg,#06132c,#0a2c64 65%,#07152f);padding:82px 0 74px;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:42px;align-items:center}.eyebrow{display:inline-block;border:1px solid #7db8ff66;background:#ffffff0d;color:#b9dcff;padding:8px 13px;border-radius:30px;font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}.hero h1{font-size:clamp(2.8rem,6vw,5rem);line-height:.98;letter-spacing:-.055em;margin:20px 0}.hero h1 span{color:var(--gold)}.hero p{font-size:1.1rem;line-height:1.75;color:#d7e5ff;max-width:570px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}.ghost{border:1px solid #ffffff70;color:white;padding:13px 19px;border-radius:999px;font-weight:700}.hero-art{position:relative}.hero-art img{width:100%;display:block;border-radius:22px;box-shadow:0 25px 70px #0008;border:1px solid #ffffff45;transform:rotate(1deg)}.float{position:absolute;bottom:-20px;left:-22px;background:white;color:var(--ink);padding:14px 18px;border-radius:14px;box-shadow:0 15px 40px #0004;font-weight:800}.float small{display:block;color:var(--muted);font-weight:600;margin-top:3px}.section{padding:76px 0}.section.alt{background:var(--paper)}.center{text-align:center}.kicker{color:var(--blue);font-size:.78rem;font-weight:900;text-transform:uppercase;letter-spacing:.14em}.section h2{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.04em;margin:10px 0 12px}.lead{color:var(--muted);line-height:1.7;max-width:680px;margin:0 auto}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:35px}.card{padding:25px;border:1px solid #e2eaf7;border-radius:20px;background:white;box-shadow:0 12px 35px #0b2c5c08}.ico{width:48px;height:48px;display:grid;place-items:center;border-radius:14px;background:#eaf2ff;color:var(--blue);font-size:1.4rem}.card h3{margin:18px 0 8px}.card p{color:var(--muted);line-height:1.65;font-size:.94rem}.portfolio{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:34px}.work{background:white;border-radius:20px;overflow:hidden;border:1px solid #e2eaf7;box-shadow:0 12px 35px #0b2c5c0b}.work img{width:100%;height:auto;display:block}.work div{padding:16px 19px;font-weight:800}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}.step{padding:22px;border-radius:18px;background:#0c2450;color:white}.step b{display:block;color:var(--gold);font-size:1.5rem;margin-bottom:10px}.step p{color:#d0def5;line-height:1.6;margin-bottom:0}.contact{background:linear-gradient(125deg,#07152f,#0d3a82);color:white;border-radius:28px;padding:42px;display:grid;grid-template-columns:1fr auto;gap:25px;align-items:center}.contact p{color:#d5e3ff;line-height:1.7}.contact-links{display:flex;flex-direction:column;gap:12px}.contact-links a{padding:13px 17px;border-radius:12px;background:#ffffff14;border:1px solid #ffffff2b;font-weight:700}.footer{background:#050e20;color:#b9c8df;padding:26px 0;font-size:.86rem}.footerin{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.wa-float{position:fixed;right:20px;bottom:20px;z-index:6;background:#20c968;color:white;padding:15px 19px;border-radius:50px;font-weight:900;box-shadow:0 8px 28px #0004}.menu{display:none;background:none;border:1px solid #ffffff55;color:white;padding:8px 11px;border-radius:8px;font-size:1.1rem}
-
-.work-cta {
-  display: block;
-  margin: 0 19px 18px;
-  padding: 13px;
-  border-radius: 12px;
-  background: #1268e8;
-  color: white;
-  text-align: center;
-  font-weight: 800;
-  transition: .3s;
+:root{
+--navy:#07152f;
+--blue:#1268e8;
+--cyan:#4cc9f0;
+--gold:#ffc928;
+--ink:#10203d;
+--muted:#64748b;
+--paper:#f5f8ff;
 }
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink);background:white}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1120px,92%);margin:auto}
 
-.work-cta:hover {
-  background: #07152f;
-  transform: translateY(-2px);
+.nav{position:sticky;top:0;z-index:5;background:#07152fee;backdrop-filter:blur(14px);color:#fff;border-bottom:1px solid #ffffff20}
+.navin{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-weight:900;font-size:1.25rem;letter-spacing:.04em}
+.brand b{color:var(--gold)}
+.links{display:flex;gap:23px;font-size:.9rem;color:#dce8ff}
+.links a:hover{color:var(--gold)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 20px;border-radius:999px;font-weight:800;background:var(--gold);color:#101b32;box-shadow:0 8px 24px #ffc92830}
+.btn.blue{background:var(--blue);color:white}
+
+.hero{color:white;background:radial-gradient(circle at 80% 10%,#174fa4 0,transparent 32%),linear-gradient(125deg,#06132c,#0a2c64 65%,#07152f);padding:82px 0 74px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:42px;align-items:center}
+.eyebrow{display:inline-block;border:1px solid #7db8ff66;background:#ffffff0d;color:#b9dcff;padding:8px 13px;border-radius:30px;font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.hero h1{font-size:clamp(2.8rem,6vw,5rem);line-height:.98;letter-spacing:-.055em;margin:20px 0}
+.hero h1 span{color:var(--gold)}
+.hero p{font-size:1.1rem;line-height:1.75;color:#d7e5ff;max-width:570px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}
+.ghost{border:1px solid #ffffff70;color:white;padding:13px 19px;border-radius:999px;font-weight:700}
+.hero-art{position:relative}
+.hero-art img{width:100%;display:block;border-radius:22px;box-shadow:0 25px 70px #0008;border:1px solid #ffffff45;transform:rotate(1deg)}
+.float{position:absolute;bottom:-20px;left:-22px;background:white;color:var(--ink);padding:14px 18px;border-radius:14px;box-shadow:0 15px 40px #0004;font-weight:800}
+.float small{display:block;color:var(--muted);font-weight:600;margin-top:3px}
+
+.section{padding:76px 0}
+.section.alt{background:var(--paper)}
+.center{text-align:center}
+.kicker{color:var(--blue);font-size:.78rem;font-weight:900;text-transform:uppercase;letter-spacing:.14em}
+.section h2{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.04em;margin:10px 0 12px}
+.lead{color:var(--muted);line-height:1.7;max-width:680px;margin:0 auto}
+
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:35px}
+.card{padding:25px;border:1px solid #e2eaf7;border-radius:20px;background:white;box-shadow:0 12px 35px #0b2c5c08}
+.ico{width:48px;height:48px;display:grid;place-items:center;border-radius:14px;background:#eaf2ff;color:var(--blue);font-size:1.4rem}
+.card h3{margin:18px 0 8px}
+.card p{color:var(--muted);line-height:1.65;font-size:.94rem}
+
+/* CREATIVE GALLERIES */
+.gallery-heading{margin-top:55px;margin-bottom:22px}
+.gallery-heading h3{font-size:1.65rem;margin:0 0 8px}
+.gallery-heading p{color:var(--muted);margin:0;line-height:1.6}
+
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:left}
+.work{background:white;border-radius:20px;overflow:hidden;border:1px solid #e2eaf7;box-shadow:0 12px 35px #0b2c5c0b;transition:.3s}
+.work:hover{transform:translateY(-5px);box-shadow:0 18px 40px #0b2c5c18}
+.work img{width:100%;height:280px;object-fit:contain;display:block;background:#edf2fa;padding:8px}
+.work-info{padding:17px}
+.work-info h4{margin:0 0 7px;font-size:1.05rem}
+.work-info p{margin:0;color:var(--muted);font-size:.9rem;line-height:1.5}
+.work-cta{display:block;margin:0 17px 17px;padding:13px;border-radius:12px;background:var(--blue);color:white;text-align:center;font-weight:800;transition:.3s}
+.work-cta:hover{background:var(--navy)}
+
+.logo-gallery{grid-template-columns:repeat(2,1fr);max-width:760px;margin-left:auto;margin-right:auto}
+.logo-gallery .work img{height:260px}
+
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+.step{padding:22px;border-radius:18px;background:#0c2450;color:white}
+.step b{display:block;color:var(--gold);font-size:1.5rem;margin-bottom:10px}
+.step p{color:#d0def5;line-height:1.6;margin-bottom:0}
+
+.contact{background:linear-gradient(125deg,#07152f,#0d3a82);color:white;border-radius:28px;padding:42px;display:grid;grid-template-columns:1fr auto;gap:25px;align-items:center}
+.contact p{color:#d5e3ff;line-height:1.7}
+.contact-links{display:flex;flex-direction:column;gap:12px}
+.contact-links a{padding:13px 17px;border-radius:12px;background:#ffffff14;border:1px solid #ffffff2b;font-weight:700}
+
+.footer{background:#050e20;color:#b9c8df;padding:26px 0;font-size:.86rem}
+.footerin{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:6;background:#20c968;color:white;padding:15px 19px;border-radius:50px;font-weight:900;box-shadow:0 8px 28px #0004}
+.menu{display:none;background:none;border:1px solid #ffffff55;color:white;padding:8px 11px;border-radius:8px;font-size:1.1rem}
+
+@media(max-width:760px){
+.links{display:none;position:absolute;top:72px;left:0;right:0;background:#07152f;padding:18px 4%;flex-direction:column}
+.links.open{display:flex}
+.menu{display:block}
+.navin>.btn{display:none}
+.hero{padding:58px 0}
+.hero-grid{grid-template-columns:1fr}
+.hero-art{max-width:540px;margin:12px auto 0}
+.float{left:8px}
+.cards{grid-template-columns:1fr}
+.gallery{grid-template-columns:1fr}
+.logo-gallery{grid-template-columns:1fr}
+.steps{grid-template-columns:1fr}
+.contact{grid-template-columns:1fr;padding:28px}
+.section{padding:58px 0}
 }
-
-  @media(max-width:760px){.links{display:none;position:absolute;top:72px;left:0;right:0;background:#07152f;padding:18px 4%;flex-direction:column}.links.open{display:flex}.menu{display:block}.navin>.btn{display:none}.hero{padding:58px 0}.hero-grid{grid-template-columns:1fr}.hero-art{max-width:540px;margin:12px auto 0}.float{left:8px}.cards{grid-template-columns:1fr}.portfolio{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.contact{grid-template-columns:1fr;padding:28px}.section{padding:58px 0}}
 </style>
 </head>
+
 <body>
-<header class="nav"><div class="wrap navin"><a class="brand" href="#home">MALIX <b>DIGITAL</b></a><nav class="links" id="links"><a href="#home">Home</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#about">About</a><a href="#contact">Contact</a></nav><a class="btn" href="https://wa.me/2348030627369?text=Hello%20Malix%20Digital%2C%20I%20would%20like%20to%20make%20an%20enquiry.">Chat on WhatsApp</a><button class="menu" aria-label="Open menu" onclick="document.getElementById('links').classList.toggle('open')">☰</button></div></header>
+
+<header class="nav">
+<div class="wrap navin">
+<a class="brand" href="#home">MALIX <b>DIGITAL</b></a>
+
+<nav class="links" id="links">
+<a href="#home">Home</a>
+<a href="#services">Services</a>
+<a href="#portfolio">Portfolio</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<a class="btn" href="https://wa.me/2348030627369?text=Hello%20Malix%20Digital%2C%20I%20would%20like%20to%20make%20an%20enquiry.">Chat on WhatsApp</a>
+
+<button class="menu" aria-label="Open menu" onclick="document.getElementById('links').classList.toggle('open')">☰</button>
+</div>
+</header>
+
 <main>
-<section class="hero" id="home"><div class="wrap hero-grid"><div><span class="eyebrow">Your ideas, professionally delivered</span><h1>Make your brand <span>stand out.</span></h1><p>Welcome to Malix Digital — your creative and technology partner for professional websites, stunning flyers, reliable typing services and digital brand solutions.</p><div class="actions"><a class="btn" href="https://wa.me/2348030627369?text=Hello%20Malix%20Digital%2C%20I%20want%20to%20place%20an%20order.">Start a project →</a><a class="ghost" href="#services">Explore services</a></div></div><div class="hero-art"><img src="assets/website-services-flyer.png" alt="Malix Digital website and technology services promotional design"><div class="float">Creative thinking. Digital results.<small>Design • Develop • Create</small></div></div></div></section>
-<section class="section" id="services"><div class="wrap center"><span class="kicker">What we do</span><h2>Digital services that move you forward</h2><p class="lead">From building your online presence to preparing polished business documents, get dependable creative support in one place.</p><div class="cards">
-<article class="card"><div class="ico">⌘</div><h3>Website Design & Development</h3><p>Responsive business websites, school websites, portfolios, online stores and personal websites.</p></article>
-<article class="card"><div class="ico">✦</div><h3>Flyer & Graphic Design</h3><p>Eye-catching promotional flyers, business adverts, event graphics, social media designs and brand visuals.</p></article>
-<article class="card"><div class="ico">▤</div><h3>Typing & Document Services</h3><p>Word documents, reports, letters, assignments, PDF formatting, editing and document conversion.</p></article>
-<article class="card"><div class="ico">▦</div><h3>Excel & PowerPoint</h3><p>Data entry, spreadsheets, calculations, presentations, slide layouts and professional formatting.</p></article>
-<article class="card"><div class="ico">◈</div><h3>Logo & Brand Identity</h3><p>Logo concepts and consistent visual identity to help your business look polished and recognizable.</p></article>
-<article class="card"><div class="ico">◎</div><h3>Digital Business Solutions</h3><p>Practical digital support to help individuals, schools and businesses work smarter online.</p></article>
-</div></div></section>
 
-<section class="section alt" id="portfolio">
-  <div class="wrap center">
-    <span class="kicker">Our creative showcase</span>
-    <h2>Creativity you can see. Quality you can trust.</h2>
-    <p class="lead">
-      Explore our creative work and discover how Malix Digital
-      can bring your ideas to life.
-    </p>
+<!-- HERO -->
+<section class="hero" id="home">
+<div class="wrap hero-grid">
+<div>
+<span class="eyebrow">Your ideas, professionally delivered</span>
+<h1>Make your brand <span>stand out.</span></h1>
+<p>Welcome to Malix Digital — your creative and technology partner for professional websites, stunning flyers, reliable typing services and digital brand solutions.</p>
 
-    <div class="portfolio">
+<div class="actions">
+<a class="btn" href="https://wa.me/2348030627369?text=Hello%20Malix%20Digital%2C%20I%20want%20to%20place%20an%20order.">Start a project →</a>
+<a class="ghost" href="#services">Explore services</a>
+</div>
+</div>
 
-      <article class="work">
-        <img src="assets/website-services-flyer.png"
-             alt="Malix Digital website services flyer">
-        <div>Website Design & Development</div>
-        <a class="work-cta"
-           href="https://wa.me/2348030627369?text=Hello%20Malix%20Digital%2C%20I%20want%20a%20website.">
-          Request a Website →
-        </a>
-      </article>
-
-      <article class="work">
-        <img src="assets/typing-services-flyer.png"
-             alt="Malix Digital typing services flyer">
-        <div>Typing & Document Services</div>
-        <a class="work-cta"
-           href="https://wa.me/2348030627369?text=Hello%20Malix%20Digital%2C%20I%20need%20typing%20services.">
-          Order a Document →
-        </a>
-      </article>
-
-    </div>
-
-    <div style="margin-top:35px">
-      <h3>Have something creative in mind?</h3>
-      <p class="lead">Let's turn your ideas into something extraordinary.</p>
-      <a class="btn blue"
-         href="https://wa.me/2348030627369?text=Hello%20Malix%20Digital%2C%20I%20want%20to%20discuss%20a%20creative%20project."
-         style="margin-top:20px">
-        Start Your Project →
-      </a>
-    </div>
-  </div>
+<div class="hero-art">
+<img src="assets/images/flyer-1.jpg" alt="Malix Digital creative flyer design">
+<div class="float">Creative thinking. Digital results.<small>Design • Develop • Create</small></div>
+</div>
+</div>
 </section>
 
-<section class="section" id="about"><div class="wrap center"><span class="kicker">Why Malix Digital</span><h2>Creative solutions. Reliable service.</h2><p class="lead">We believe every idea deserves a strong presentation. Our goal is to help people and businesses communicate clearly, look professional and grow with the right digital tools.</p><div class="steps"><div class="step"><b>01 / Understand</b><strong>We listen to your idea.</strong><p>Tell us what you need, your audience and your preferred outcome.</p></div><div class="step"><b>02 / Create</b><strong>We bring it to life.</strong><p>We work on your design, website or document with care and attention.</p></div><div class="step"><b>03 / Deliver</b><strong>You receive your work.</strong><p>We share the completed work and discuss any agreed adjustments.</p></div></div></div></section>
-<section class="section alt" id="contact"><div class="wrap"><div class="contact"><div><span class="kicker" style="color:#ffc928">Let's work together</span><h2>Have a project in mind?</h2><p>Send a message on WhatsApp for enquiries, quotes and orders. We would love to hear what you're planning.</p><a class="btn" href="https://wa.me/2348030627369?text=Hello%20Malix%20Digital%2C%20I%20have%20a%20project%20enquiry.">Chat with us on WhatsApp →</a></div><div class="contact-links"><a href="https://wa.me/2348030627369">WhatsApp: 0803 062 7369</a><a href="tel:+2348030627369">Call: 0803 062 7369</a><a href="mailto:oyewaleabdulmalik48@gmail.com">oyewaleabdulmalik48@gmail.com</a></div></div></div></section>
-</main><footer class="footer"><div class="wrap footerin"><span>© <span id="year"></span> Malix Digital. All rights reserved.</span><span>Design • Develop • Create • Deliver</span></div></footer><a class="wa-float" href="https://wa.me/2348030627369?text=Hello%20Malix%20Digital%2C%20I%20need%20your%20services." aria-label="Chat with Malix Digital on WhatsApp">☏ WhatsApp</a>
-<script>document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('#links a').forEach(a=>a.addEventListener('click',()=>document.getElementById('links').classList.remove('open')));</script>
-</body></html>
+<!-- SERVICES -->
+<section class="section" id="services">
+<div class="wrap center">
+<span class="kicker">What we do</span>
+<h2>Digital services that move you forward</h2>
+<p class="lead">From building your online presence to preparing polished business documents, get dependable creative support in one place.</p>
+
+<div class="cards">
+<article class="card">
+<div class="ico">⌘</div>
+<h3>Website Design & Development</h3>
+<p>Responsive business websites, school websites, portfolios, online stores and personal websites.</p>
+</article>
+
+<article class="card">
+<div class="ico">✦</div>
+<h3>Flyer & Graphic Design</h3>
+<p>Eye-catching promotional flyers, business adverts, event graphics, social media designs and brand visuals.</p>
+</article>
+
+<article class="card">
+<div class="ico">▤</div>
+<h3>Typing & Document Services</h3>
+<p>Word documents, reports, letters, assignments, PDF formatting, editing and document conversion.</p>
+</article>
+
+<article class="card">
+<div class="ico">▦</div>
+<h3>Excel & PowerPoint</h3>
+<p>Data entry, spreadsheets, calculations, presentations, slide layouts and professional formatting.</p>
+</article>
+
+<article class="card">
+<div class="ico">◈</div>
+<h3>Logo & Brand Identity</h3>
+<p>Logo concepts and consistent visual identity to help your business look polished and recognizable.</p>
+</article>
+
+<article class="card">
+<div class="ico">◎</div>
+<h3>Digital Business Solutions</h3>
+<p>Practical digital support to help individuals, schools and businesses work smarter online.</p>
+</article>
+</div>
+</div>
+</section>
+
+<!-- PORTFOLIO -->
+<section class="section alt" id="portfolio">
+<div class="wrap center">
+
+<span class="kicker">Our creative showcase</span>
+<h2>Creativity you can see. Quality you can trust.</h2>
+<p class="lead">Explore our designs and discover how Malix Digital can bring your ideas to life.</p>
+
+<!-- FLYERS -->
+<div class="gallery-heading">
+<h3>Flyer Designs</h3>
+<p>Creative designs made to help businesses and events stand out.</p>
+</div>
+
+<div class="gallery">
+
+<article class="work">
+<img src="assets/images/flyer-1.jpg" alt="Flyer design sample one">
+<div class="work-info"><h4>Flyer Design 01</h4><p>Creative promotional and advertising design.</p></div>
+<a class="work-cta" href="https://wa.me/2348030627369?text=Hello%20Malix%20Digital%2C%20I%20am%20interested%20in%20a%20flyer%20like%20Flyer%201.">Enquire on WhatsApp →</a>
+</article>
+
+<article class="work">
+<img src="assets/images/flyer-2.jpg" alt="Flyer design sample two">
+<div class="work-info"><h4>Flyer Design 02</h4><p>Professional graphics for your business.</p></div>
+<a class="work-cta" href="https://wa.me/2348030627369?text=Hello%20Malix%20Digital%2C%20I%20am%20interested%20in%20a%20flyer%20like%20Flyer%202.">Enquire on WhatsApp →</a>
+</article>
+
+<article class="work">
+<img src="assets/images/flyer-3.jpg" alt="Flyer design sample three">
+<div class="work-info"><h4>Flyer Design 03</h4><p>Eye-catching visual communication.</p></div>
+<a class="work-cta" href="https://wa.me/2348030627369?text=Hello%20Malix%20Digital%2C%20I%20am%20interested%20in%20a%20flyer%20like%20Flyer%203.">Enquire on WhatsApp →</a>
+</article>
+
+</div>
+
+<!-- LOGOS -->
+<div class="gallery-heading">
+<h3>Logo & Brand Identity</h3>
+<p>Distinctive brand visuals to give businesses a recognizable identity.</p>
+</div>
+
+<div class="gallery logo-gallery">
+
+<article class="work">
+<img src="assets/images/logo-1.jpg" alt="Logo design sample one">
+<div class="work-info"><h4>Logo Design 01</h4><p>A unique visual identity concept.</p></div>
+<a class="work-cta" href="https://wa.me/2348030627369?text=Hello%20Malix%20Digital%2C%20I%20need%20a%20logo%20design.">Request a Logo →</a>
+</article>
+
+<article class="work">
+<img src="assets/images/logo-2.jpg" alt="Logo design sample two">
+<div class="work-info"><h4>Logo Design 02</h4><p>Creative branding for a business.</p></div>
+<a class="work-cta" href="https://wa.me/2348030627369?text=Hello%20Malix%20Digital%2C%20I%20need%20a%20logo%20design.">Request a Logo →</a>
+</article>
+
+</div>
+
+<!-- PROMOTIONS -->
+<div class="gallery-heading">
+<h3>Promotional Designs</h3>
+<p>Promotional artwork designed to attract attention and communicate your message.</p>
+</div>
+
+<div class="gallery">
+
+<article class="work">
+<img src="assets/images/poster-1.jpg" alt="Promotional design sample one">
+<div class="work-info"><h4>Promotional Design 01</h4><p>Promotional artwork for products and services.</p></div>
+<a class="work-cta" href="https://wa.me/2348030627369?text=Hello%20Malix%20Digital%2C%20I%20need%20a%20promotional%20design.">Order a Design →</a>
+</article>
+
+<article class="work">
+<img src="assets/images/poster-2.jpg" alt="Promotional design sample two">
+<div class="work-info"><h4>Promotional Design 02</h4><p>Creative advertising for your brand.</p></div>
+<a class="work-cta" href="https://wa.me/2348030627369?text=Hello%20Malix%20Digital%2C%20I%20need%20a%20promotional%20design.">Order a Design →</a>
+</article>
+
+</div>
+
+<div style="margin-top:45px">
+<h3>Have something creative in mind?</h3>
+<p class="lead">Let's turn your ideas into something extraordinary.</p>
+<a class="btn blue" href="https://wa.me/2348030627369?text=Hello%20Malix%20Digital%2C%20I%20want%20to%20discuss%20a%20creative%20project." style="margin-top:20px">Start Your Project →</a>
+</div>
+
+</div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+<div class="wrap center">
+<span class="kicker">Why Malix Digital</span>
+<h2>Creative solutions. Reliable service.</h2>
+<p class="lead">We believe every idea deserves a strong presentation. Our goal is to help people and businesses communicate clearly, look professional and grow with the right digital tools.</p>
+
+<div class="steps">
+<div class="step">
+<b>01 / Understand</b>
+<strong>We listen to your idea.</strong>
+<p>Tell us what you need, your audience and your preferred outcome.</p>
+</div>
+
+<div class="step">
+<b>02 / Create</b>
+<strong>We bring it to life.</strong>
+<p>We work on your design, website or document with care and attention.</p>
+</div>
+
+<div class="step">
+<b>03 / Deliver</b>
+<strong>You receive your work.</strong>
+<p>We share the completed work and discuss any agreed adjustments.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section class="section alt" id="contact">
+<div class="wrap">
+<div class="contact">
+<div>
+<span class="kicker" style="color:#ffc928">Let's work together</span>
+<h2>Have a project in mind?</h2>
+<p>Send a message on WhatsApp for enquiries, quotes and orders. We would love to hear what you're planning.</p>
+<a class="btn" href="https://wa.me/2348030627369?text=Hello%20Malix%20Digital%2C%20I%20have%20a%20project%20enquiry.">Chat with us on WhatsApp →</a>
+</div>
+
+<div class="contact-links">
+<a href="https://wa.me/2348030627369">WhatsApp: 0803 062 7369</a>
+<a href="tel:+2348030627369">Call: 0803 062 7369</a>
+<a href="mailto:oyewaleabdulmalik48@gmail.com">oyewaleabdulmalik48@gmail.com</a>
+</div>
+</div>
+</div>
+</section>
+
+</main>
+
+<footer class="footer">
+<div class="wrap footerin">
+<span>© <span id="year"></span> Malix Digital. All rights reserved.</span>
+<span>Design • Develop • Create • Deliver</span>
+</div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/2348030627369?text=Hello%20Malix%20Digital%2C%20I%20need%20your%20services." aria-label="Chat with Malix Digital on WhatsApp">☏ WhatsApp</a>
+
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+
+document.querySelectorAll('#links a').forEach(a=>{
+a.addEventListener('click',()=>{
+document.getElementById('links').classList.remove('open');
+});
+});
+</script>
+
+</body>
+</html>
